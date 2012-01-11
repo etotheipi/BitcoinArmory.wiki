@@ -1,0 +1,1 @@
+There is no plans to maintain this wiki, yet.  Information relevant to Armory will temporarily be located on the top posting of the [bitcointalk.org forums](https://bitcointalk.org/index.php?topic=56424.0) and eventually will be move primarily to [www.BitcoinArmory.com](www.BitcoinArmory.com)
